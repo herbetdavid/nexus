@@ -1,0 +1,4 @@
+node_modules/
+mindcare.db
+.env
+*.log
